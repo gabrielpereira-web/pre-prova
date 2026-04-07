@@ -1,0 +1,47 @@
+  body {
+        margin: 0;
+       height: 100vh;
+
+        background-image: url(https://cmsapi-frontend.naruto-official.com/site/api/naruto/Image/get?path=/naruto/en/topspecialbanner/2026/03/18/ayHyJYbcmmtPsglY/0gwB1O4WatkyJhaVZia2LnoJX3WemP2S.jpeg);
+        background-size: cover;
+        background-position:  center center;
+        background-repeat:no-repeat;
+    }
+ .container {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 15px 30 px;
+
+ }
+
+ .container ul{
+    list-style: none;
+    display: flex;
+    margin:0;
+    padding: 0;
+    gap:40px;
+ }
+ .container li{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(0%) hue-rotate(124deg) brightness(105%) contrast(105%);
+ }
+ .container a{
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color:azure;
+    font-weight: bold;
+    gap:8px;
+    
+ }
+ .container a img{
+    display: block;
+    
+ }
+ .container a{
+    display: flex;
+    
+ }
